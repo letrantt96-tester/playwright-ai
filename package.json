@@ -1,0 +1,16 @@
+{
+  "name": "playwright-ai",
+  "private": true,
+  "description": "Playwright Test automation for the WooCommerce course shop. Specs, test cases and manual evidence live in ../qa-agent.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}

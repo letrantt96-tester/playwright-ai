@@ -1,0 +1,20 @@
+# Secrets: không commit mật khẩu, khoá
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+
+# Playwright output
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Log, OS, editor
+*.log
+.DS_Store
+Thumbs.db
+.idea/
