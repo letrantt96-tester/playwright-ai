@@ -7,7 +7,7 @@
 ## 2. Nguyên tắc làm việc
 - Trả lời bằng tiếng Việt; code, tên file và commit viết bằng tiếng Anh.
 - Mỗi test code theo một test case có sẵn (mã `ECOM-n` của khoá học, hoặc `<MÃ>-TC-NN` trong `../qa-agent/test-cases/`). Bước và kết quả mong đợi lấy từ test case, không tự đoán; test case thiếu bước hay kết quả mong đợi chưa rõ thì hỏi lại.
-- Chỉ báo PASS/FAIL sau khi đã chạy test, kèm kết quả chạy và report.
+- Chỉ báo PASS/FAIL sau khi đã chạy test, kèm kết quả chạy và report. Sau mỗi lần chạy test theo yêu cầu, luôn chụp evidence cho từng test case đã chạy bằng skill [get-evidence](../qa-agent/.agents/skills/get-evidence/SKILL.md) (chạy từ `../qa-agent`), lưu ở `../qa-agent/evidence/`; ảnh Playwright tự chụp không thay thế.
 
 ## 3. Viết test
 - File `tests/<mã test case>-<feature>.spec.ts`, ví dụ `tests/ecom-1-homepage.spec.ts`. Tên test bắt đầu bằng mã test case: `test('ECOM-1: ...')`.
